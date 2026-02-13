@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public Transport Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- login page: index.html -->
+    <div class="card" id="login-page">
+        <h2> Transport Login</h2>
+        <input type="text" id="login-username" placeholder="Username" autocomplete="off">
+        <input type="password" id="login-password" placeholder="Password">
+        <button id="login-btn">Login</button>
+        <button id="register-nav-btn" class="secondary">Register</button>
+        <div id="login-error" class="error-msg"></div>
+    </div>
+
+    <!-- registration page: register.html (hidden by default) -->
+    <div class="card" id="register-page" style="display: none;">
+        <h2> Create account</h2>
+        <input type="text" id="reg-username" placeholder="Username">
+        <input type="email" id="reg-email" placeholder="Email">
+        <input type="password" id="reg-password" placeholder="Password">
+        <input type="password" id="reg-confirm" placeholder="Confirm password">
+        <button id="create-account-btn">Create Account</button>
+        <button id="back-to-login-btn" class="secondary">Back to Login</button>
+        <div id="reg-error" class="error-msg"></div>
+        <div id="reg-success" class="success-msg"></div>
+    </div>
+
+    <!-- dashboard page: dashboard.html (hidden by default) -->
+    <div id="dashboard-page" style="display: none;">
+        <div class="dashboard-header">
+            <h2> Dashboard · Public transport</h2>
+            <button id="logout-btn" class="secondary">Logout</button>
+        </div>
+
+        <!-- stats cards -->
+        <div class="stats-row">
+            <div class="stat-card"> Buses <span id="stat-buses">0</span></div>
+            <div class="stat-card"> Commuters <span id="stat-commuters">0</span></div>
+            <div class="stat-card"> Services <span id="stat-services">0</span></div>
+        </div>
+
+        <!-- add forms row -->
+        <div class="forms-row">
+            <!-- add bus -->
+            <div class="mini-card">
+                <h4>Add bus</h4>
+                <input type="text" id="bus-number" placeholder="Number (e.g. 101)">
+                <input type="text" id="bus-route" placeholder="Route (e.g. City A–B)">
+                <input type="number" id="bus-capacity" placeholder="Capacity">
+                <button id="add-bus-btn"> Add bus</button>
+            </div>
+            <!-- add commuter -->
+            <div class="mini-card">
+                <h4>Add commuter</h4>
+                <input type="text" id="commuter-name" placeholder="Full name">
+                <input type="text" id="commuter-card" placeholder="Card number">
+                <button id="add-commuter-btn"> Add commuter</button>
+            </div>
+            <!-- add service -->
+            <div class="mini-card">
+                <h4>Add service</h4>
+                <input type="text" id="service-name" placeholder="Service name">
+                <input type="text" id="service-city" placeholder="City">
+                <button id="add-service-btn"> Add service</button>
+            </div>
+        </div>
+
+        <!-- lists with tables -->
+        <div class="tables-row">
+            <div class="table-card">
+                <h4> Bus list</h4>
+                <table id="bus-table">
+                    <thead><tr><th>Number</th><th>Route</th><th>Capacity</th><th></th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="table-card">
+                <h4> Commuter list</h4>
+                <table id="commuter-table">
+                    <thead><tr><th>Name</th><th>Card number</th><th></th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="table-card">
+                <h4> Service list</h4>
+                <table id="service-table">
+                    <thead><tr><th>Name</th><th>City</th><th></th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Bus map route link - added at the bottom as requested -->
+        <div class="map-link-container">
+            <a href="https://yandex.kz/maps/ru/163/astana/routes/bus_18/796d617073626d313a2f2f7472616e7369742f6c696e653f69643d32313731323735373839266c6c3d37312e34303434383625324335312e313233313233266e616d653d313826723d313230303026747970653d627573/?l=masstransit&ll=71.409223%2C51.127182&tab=stops&z=14.16" target="_blank" class="map-link">
+               <button>Bus route map</button> 
+            </a>
+        </div>
+    </div>
+
+    <!-- hidden placeholder for success messages -->
+    <div style="display: none;" id="temp-success"></div>
+
+    <!-- include script -->
+    <script src="script.js"></script>
+</body>
+</html>

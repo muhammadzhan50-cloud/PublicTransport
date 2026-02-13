@@ -1,0 +1,231 @@
+/* style.css */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+body {
+    background: #e5f0ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem 2rem 2.5rem;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 12px 28px rgba(0, 30, 70, 0.12);
+    border: 1px solid rgba(0, 70, 150, 0.1);
+    text-align: center;
+}
+h2 {
+    color: #0b3b5c;
+    margin-bottom: 1.7rem;
+    font-weight: 500;
+    letter-spacing: -0.2px;
+}
+input {
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+    margin: 0.5rem 0;
+    border: 1px solid #bdd3e8;
+    border-radius: 40px;
+    font-size: 1rem;
+    background: #f9fcff;
+    transition: 0.15s;
+}
+input:focus {
+    outline: none;
+    border-color: #2a7de1;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(42,125,225,0.15);
+}
+button {
+    background: #1a66c9;
+    color: white;
+    border: none;
+    padding: 0.9rem 1.5rem;
+    margin: 0.7rem 0 0.3rem;
+    border-radius: 40px;
+    font-size: 1rem;
+    font-weight: 500;
+    width: 100%;
+    cursor: pointer;
+    border: 1px solid #1557b0;
+    transition: 0.15s;
+}
+button:hover {
+    background: #1557b0;
+    transform: scale(1.01);
+}
+button.secondary {
+    background: white;
+    color: #1a4c7a;
+    border: 1px solid #b0c9e0;
+    margin-top: 0.2rem;
+}
+button.secondary:hover {
+    background: #eaf2fd;
+    border-color: #7fa3c9;
+    transform: none;
+}
+.error-msg {
+    color: #c0392b;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    background: #ffeae5;
+    padding: 0.5rem;
+    border-radius: 30px;
+}
+.success-msg {
+    color: #0f6840;
+    background: #dcfce7;
+    padding: 0.5rem;
+    border-radius: 30px;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+}
+/* dashboard */
+#dashboard-page {
+    width: 100%;
+    max-width: 1200px;
+    background: white;
+    border-radius: 28px;
+    padding: 2rem;
+    box-shadow: 0 18px 35px rgba(0,40,80,0.15);
+}
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+.dashboard-header h2 {
+    margin-bottom: 0;
+    color: #103a5e;
+}
+#logout-btn {
+    width: auto;
+    padding: 0.6rem 2rem;
+    margin: 0;
+}
+.stats-row {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+.stat-card {
+    background: #e8f0fe;
+    padding: 1.5rem 2rem;
+    border-radius: 30px;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #0b3f64;
+    box-shadow: inset 0 -1px 0 white;
+    flex: 1 1 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #c9ddef;
+}
+.stat-card span {
+    background: #1e6bc7;
+    color: white;
+    padding: 0.25rem 1rem;
+    border-radius: 50px;
+    font-size: 1.3rem;
+}
+.forms-row {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+.mini-card {
+    background: #f5faff;
+    border-radius: 24px;
+    padding: 1.5rem 1.2rem 1.8rem;
+    flex: 1 1 250px;
+    border: 1px solid #d5e4f5;
+}
+.mini-card h4 {
+    color: #1d4b77;
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+}
+.mini-card input {
+    background: white;
+    margin: 0.3rem 0;
+}
+.mini-card button {
+    margin-top: 1rem;
+    background: #116b4e;
+    border-color: #0a4f39;
+}
+.mini-card button:hover {
+    background: #0a4f39;
+}
+.tables-row {
+    display: flex;
+    gap: 1.8rem;
+    flex-wrap: wrap;
+}
+.table-card {
+    flex: 1 1 280px;
+    background: #f8fcff;
+    border-radius: 24px;
+    padding: 1.2rem 0.8rem 1.5rem;
+    border: 1px solid #cfe1f2;
+}
+.table-card h4 {
+    color: #103a5e;
+    margin-left: 0.5rem;
+    margin-bottom: 1rem;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.9rem;
+}
+th {
+    color: #2c577c;
+    font-weight: 500;
+    padding: 0.5rem 0.2rem;
+    border-bottom: 1px solid #b7d2ea;
+}
+td {
+    padding: 0.5rem 0.2rem;
+    border-bottom: 1px solid #dde9f5;
+}
+td:last-child {
+    text-align: right;
+}
+.delete-btn {
+    background: #b0c7de;
+    color: #112b41;
+    border: none;
+    padding: 0.2rem 1rem;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    cursor: pointer;
+    width: auto;
+    margin: 0;
+    border: 1px solid #8aacc7;
+}
+.delete-btn:hover {
+    background: #9fb9d4;
+}
+/* responsive */
+@media (max-width: 700px) {
+    body { align-items: flex-start; }
+    .dashboard-header { flex-direction: column; align-items: start; gap: 1rem; }
+    #logout-btn { width: 100%; }
+}
